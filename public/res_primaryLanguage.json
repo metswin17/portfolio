@@ -12,7 +12,7 @@
     "projects": [
       {
         "title": "Tea Explorer Website",
-        "startDate": "2023",
+        "startDate": "2026",
         "description": "Team project; The Tea Explorer website is the culmination of extensive development efforts, representing my most expansive project to date. Throughout its creation, I delved into various technologies and received invaluable feedback from a talented team of curators. This platform aims to alleviate the consumer challenge of navigating the intricate landscape of teas by offering a user-friendly interface centered around an interactive map.",
         "images": [
           "images/portfolio/tea-explorer/p1.jpg",
@@ -35,11 +35,11 @@
         ]
       },
       {
-        "title": "personal-project",
-        "startDate": "2023",
+        "title": "8trackVinyl",
+        "startDate": "2026",
         "description": "Personal project; a split landing page that have my job position and skills; click on either box takes you to my resume with timeline. :)",
         "images": [
-          "images/portfolio/personal-project/p1.jpg",
+          "images/portfolio/personal-project/8trackvinyl.png",
           "images/portfolio/personal-project/p2.jpg"
         ],
         "url": "https://qilinxie02.github.io/resume/",
@@ -60,10 +60,10 @@
       },
       {
         "title": "React app: Gallery of Horns",
-        "startDate": "2024",
+        "startDate": "2026",
         "description": "One of the first react app I was working during my time in Code Fellows 301. I've learned a lot!",
         "images": [
-          "images/portfolio/personal-project/8trackvinyl.png",
+          "images/portfolio/personal-project/galleryhorns.png",
           "images/portfolio/react-app/p2.jpg"
         ],
         "url": "https://qilin-qallery-of-horns.netlify.app/",
