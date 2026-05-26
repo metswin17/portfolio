@@ -1,20 +1,20 @@
 {
     "basic_info": {
-      "name": "author",
+      "name": "Luis Lopez",
       "titles": [ "Software Developer" ],
       "social": [
         {
           "name": "github",
-          "url": "your github",
+          "url": "https://github.com/metswin17",
           "class": "fab fa-github"
         },
         {
-          "name": "Linkedin",
-          "url": "your linkedin",
+          "name": "LinkedIn",
+          "url": "https://www.linkedin.com/in/luis-lopez-480547129/",
           "class": "fab fa-linkedin"
         }
       ],
-      "image": "myProfile.jpg"
+      "image": "myProfilePic.jpg"
     },
     "skills": {
       "icons": [
