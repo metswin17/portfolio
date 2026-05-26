@@ -11,11 +11,11 @@
     },
     "projects": [
       {
-        "title": "Tea Explorer Website",
+        "title": "Salmon Cookies",
         "startDate": "2026",
         "description": "Team project; The Tea Explorer website is the culmination of extensive development efforts, representing my most expansive project to date. Throughout its creation, I delved into various technologies and received invaluable feedback from a talented team of curators. This platform aims to alleviate the consumer challenge of navigating the intricate landscape of teas by offering a user-friendly interface centered around an interactive map.",
         "images": [
-          "images/portfolio/tea-explorer/p1.jpg",
+          "images/portfolio/personal-project/salmoncookies.png",
           "images/portfolio/tea-explorer/p2.jpg"
         ],
         "url": "https://team-quicm.github.io/Tea-Explorer/index.html",
@@ -59,7 +59,7 @@
         ]
       },
       {
-        "title": "React app: Gallery of Horns",
+        "title": "Gallery of Horns",
         "startDate": "2026",
         "description": "One of the first react app I was working during my time in Code Fellows 301. I've learned a lot!",
         "images": [
