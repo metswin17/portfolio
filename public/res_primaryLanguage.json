@@ -10,6 +10,43 @@
       }
     },
     "projects": [
+
+      {
+        "title": "SaveME — Emergency Locate",
+        "startDate": "2026",
+        "description": "SaveME is a mobile emergency communication application designed to help individuals share their location and request assistance from trusted contacts.\n\nThe application combines GPS location services, emergency contact management, and native SMS and email integration within a simplified interface.\n\nBuilt using React Native, Expo, JavaScript, Node.js, Express, Sequelize, and PostgreSQL, SaveME demonstrates full-stack mobile application development, REST API integration, and automated testing.\n\nThe Android prototype has been built, installed, tested on a physical device, and successfully demonstrated.\n\nDevelopment status: Active development. Future enhancements include voice activation, periodic location updates, multilingual support, and iOS compatibility.\n\nSaveME is currently a prototype and is not a replacement for emergency services.",
+        "images": [
+          "images/portfolio/saveme/saveme-logo.png"
+        ],
+        "url": "",
+        "technologies": [
+          {
+            "class": "devicon-react-original",
+            "name": "React Native"
+          },
+          {
+            "class": "devicon-javascript-plain",
+            "name": "JavaScript"
+          },
+          {
+            "class": "devicon-nodejs-plain",
+            "name": "Node.js"
+          },
+          {
+            "class": "devicon-express-original",
+            "name": "Express"
+          },
+          {
+            "class": "devicon-postgresql-plain",
+            "name": "PostgreSQL"
+          },
+          {
+            "class": "devicon-sequelize-plain",
+            "name": "Sequelize"
+          }
+        ]
+      },
+
       {
         "title": "Salmon Cookies",
         "startDate": "2026",

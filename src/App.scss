@@ -113,6 +113,12 @@ header h1 {
 	border: 5px solid #D7CAAA;
 }
 
+.slider-image .awssld__content > img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
 .slider-tab {
 	background-color: #D7CAAA;
 	height: 25px;
@@ -144,11 +150,14 @@ header h1 {
 .foto img {
 	display: block;
 	width: 100%;
+	object-fit: contain;
 }
 
 .foto div {
 	background: #ffffff;
-	display: inline-block;
+	display: block;
+	width: 100%;
+	max-width: 400px;
 	margin: 0 auto 5% auto;
 	padding: 10px 10px 5px;
 	text-align: center;
@@ -347,12 +356,13 @@ header h1 {
 }
 
 .modal-description {
-	text-align: justify;
+	text-align: left;
+	white-space: pre-line;
 	padding: 5px 5px 0 5px;
 	margin-bottom: 20px;
-	font-size: 12px;
+	font-size: 14px;
+	line-height: 1.6;
 }
-
 .awssld__next {
 	outline: none !important;
 }
