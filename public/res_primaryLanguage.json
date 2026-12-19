@@ -1,7 +1,7 @@
 {
     "basic_info": {
-      "description_header": "Hello",
-      "description": "👋Your name. I’m currently learning full stack dev. I’m interested in leveraging tech for impactful solutions. 💜",
+      "description_header": "Hello, I'm Luis Lopez.",
+"description": "I'm a full-stack software developer, U.S. Navy veteran, and recent software development graduate with a passion for creating technology that makes a meaningful difference.\n\nMy background in military operations and satellite communications has shaped my approach to problem-solving, teamwork, adaptability, and attention to detail.\n\nMy technical experience includes JavaScript, React, React Native, Node.js, Express, REST APIs, SQL databases, authentication, and automated testing.\n\nI enjoy building applications that bring together creativity, functionality, and purpose. From emergency communication to daily inspiration and music appreciation, my projects reflect my belief that technology can improve lives and bring people together.\n\nI am committed to continuous learning, expanding my technical abilities, and contributing to solutions that make a positive impact.",
       "section_name": {
         "about": "About me",
         "projects": "Projects",

@@ -76,11 +76,8 @@ class About extends Component {
                       lineHeight: "200%",
                     }}
                   >
-                    <br />
-                    <span className="wave">{hello} :) </span>
-                    <br />
-                    <br />
-                    {about}
+                    <span className="wave">{hello}</span>
+                    <div className="about-biography">{about}</div>
                   </div>
                 </div>
               </div>
