@@ -36,6 +36,20 @@ html {
 	width: 150px;
 }
 
+.header-computer-frame {
+	width: 220px;
+	height: 175px;
+	margin: 0 auto;
+	overflow: hidden;
+	border-radius: 8px;
+}
+
+.header-computer-image {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
 header {
 	position: relative;
 	height: 520px;

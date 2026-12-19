@@ -102,7 +102,13 @@ class Header extends Component {
         <div className="row aligner" style={{height: '90%'}}>
           <div className="col-md-12">
             <div>
-              <span className="iconify header-icon" data-icon="la:laptop-code" data-inline="false"></span>
+              <div className="header-computer-frame">
+                <img
+                  src="images/header/datapoint6000.jpg"
+                  alt="Vintage Datapoint 6000 computer representing my beginnings in technology"
+                  className="header-computer-image"
+                />
+              </div>
               <br/>
               <h1 className="mb-0">
                 {name}
