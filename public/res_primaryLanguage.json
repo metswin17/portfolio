@@ -48,6 +48,44 @@
       },
 
       {
+        "title": "Humanity in Frames",
+        "startDate": "2026",
+        "description": "Humanity in Frames is a full-stack inspirational web application created to provide a peaceful digital space for reflection, personal growth, and reconnecting with humanity and nature.\n\nThe application brings together four forms of inspiration: meaningful quotes, recommended books, reflective imagery, and stories that connect us through shared human experiences.\n\nBuilt using React, JavaScript, Vite, React Bootstrap, Node.js, and Express, the application integrates the Google Books and ZenQuotes APIs to deliver inspirational content.\n\nThe project emphasizes component-based architecture, REST API integration, visual storytelling, and thoughtful user-centered design.\n\nIts guiding philosophy is simple: even a few quiet moments can change the direction of a day.\n\nFuture enhancements include allowing visitors to contribute their own inspirational stories.\n\nInspire • Learn • Grow",
+        "images": [
+          "images/portfolio/humanity-in-frames/humanity-home.png",
+          "images/portfolio/humanity-in-frames/humanity-fullpage.png",
+          "images/portfolio/humanity-in-frames/humanity-about.png"
+        ],
+        "url": "https://humanityinframes.netlify.app",
+        "technologies": [
+          {
+            "class": "devicon-react-original",
+            "name": "React"
+          },
+          {
+            "class": "devicon-javascript-plain",
+            "name": "JavaScript"
+          },
+          {
+            "class": "devicon-nodejs-plain",
+            "name": "Node.js"
+          },
+          {
+            "class": "devicon-express-original",
+            "name": "Express"
+          },
+          {
+            "class": "devicon-bootstrap-plain",
+            "name": "Bootstrap"
+          },
+          {
+            "class": "devicon-css3-plain",
+            "name": "CSS3"
+          }
+        ]
+      },
+
+      {
         "title": "Salmon Cookies",
         "startDate": "2026",
         "description": "Team project; The Tea Explorer website is the culmination of extensive development efforts, representing my most expansive project to date. Throughout its creation, I delved into various technologies and received invaluable feedback from a talented team of curators. This platform aims to alleviate the consumer challenge of navigating the intricate landscape of teas by offering a user-friendly interface centered around an interactive map.",
