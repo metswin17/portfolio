@@ -19,6 +19,13 @@ html {
 	height: 50px;
 }
 
+.header-subtitle {
+	font-family: 'Raleway', sans-serif;
+	font-size: 180%;
+	letter-spacing: 2px;
+	margin-top: 5px;
+}
+
 .title-styles {
 	font-family: 'Raleway', sans-serif;
 	font-size: 250%;
@@ -27,6 +34,20 @@ html {
 .header-icon {
 	height: 150px;
 	width: 150px;
+}
+
+.header-computer-frame {
+	width: 220px;
+	height: 175px;
+	margin: 0 auto;
+	overflow: hidden;
+	border-radius: 8px;
+}
+
+.header-computer-image {
+	display: block;
+	width: 100%;
+	height: auto;
 }
 
 header {
@@ -38,12 +59,11 @@ header {
 	-webkit-background-size: cover;
 	text-align: center;
 	overflow: hidden;
-	background-color: #e9d5a1;
-  background-size: 2px 2px; 
-	-webkit-background-size: cover;
-	-moz-background-size: cover;
-	-o-background-size: cover;
-	background-size: cover;
+    background-color: #E3F0FA;
+    background-image: linear-gradient(rgba(227, 240, 250, 0.55), rgba(227, 240, 250, 0.55)), url('./assets/portfolio-background-soft.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 	padding-top: 150px;
 	padding-bottom: 0;
 }
@@ -87,7 +107,7 @@ header .nav {
 
 .language {
 	font-size: 25px;
-	background-color: #e9d5a1;
+	background-color: #E3F0FA;
 	padding-bottom: 10px;
 	padding-top: 80px;
 }
@@ -104,6 +124,12 @@ header h1 {
 
 .slider-image {
 	border: 5px solid #D7CAAA;
+}
+
+.slider-image .awssld__content > img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
 }
 
 .slider-tab {
@@ -137,11 +163,14 @@ header h1 {
 .foto img {
 	display: block;
 	width: 100%;
+	object-fit: contain;
 }
 
 .foto div {
 	background: #ffffff;
-	display: inline-block;
+	display: block;
+	width: 100%;
+	max-width: 400px;
 	margin: 0 auto 5% auto;
 	padding: 10px 10px 5px;
 	text-align: center;
@@ -213,6 +242,12 @@ header h1 {
 	font-size: 160%;
 }
 
+.about-biography {
+	white-space: pre-line;
+	text-align: left;
+	margin-top: 20px;
+}
+
 .font-trebuchet {
 	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
@@ -232,9 +267,8 @@ header h1 {
 }
 
 #resume {
-	background: #efe1bd;
+	background: #EFF6FC;
 }
-
 .experience-icon {
 	font-size: 300%;
 	margin-top: 25%;
@@ -335,12 +369,13 @@ header h1 {
 }
 
 .modal-description {
-	text-align: justify;
+	text-align: left;
+	white-space: pre-line;
 	padding: 5px 5px 0 5px;
 	margin-bottom: 20px;
-	font-size: 12px;
+	font-size: 14px;
+	line-height: 1.6;
 }
-
 .awssld__next {
 	outline: none !important;
 }
@@ -354,7 +389,7 @@ header h1 {
 }
 
 #portfolio {
-	background: #efe1bd;
+	background: #EFF6FC;
 	padding-bottom: 5%;
 }
 

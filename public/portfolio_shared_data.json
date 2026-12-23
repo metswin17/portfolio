@@ -1,7 +1,8 @@
 {
     "basic_info": {
       "name": "Luis Lopez",
-      "titles": [ "Software Developer" ],
+      "titles": ["Full-Stack Software Developer"],
+      "subtitle": "Web • Mobile • APIs",
       "social": [
         {
           "name": "github",

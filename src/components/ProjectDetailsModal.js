@@ -72,6 +72,8 @@ class ProjectDetailsModal extends Component {
               cssModule={[AwesomeSliderStyles, AwesomeSliderStyles2]}
               animation="scaleOutAnimation"
               className="slider-image"
+              bullets={this.props.data?.images?.length > 1}
+              organicArrows={this.props.data?.images?.length > 1}
             >
               {img}
             </AwesomeSlider>

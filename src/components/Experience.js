@@ -37,7 +37,16 @@ class Experience extends Component {
               color: "#fff",
               textAlign: "center",
             }}
-            icon={<i className="fab fa-angular experience-icon"></i>}
+            icon={
+              <i className={`fas ${
+                {
+                  "Goodwill Industries": "fa-graduation-cap",
+                  "Danielle Luiz Nicole Services": "fa-satellite-dish",
+                  "United States Navy": "fa-anchor",
+                  "Equitable Life Assurance": "fa-desktop"
+                }[work.company] || "fa-briefcase"
+              } experience-icon`}></i>
+            }
             key={i}
           >
             <div style={{ textAlign: "left", marginBottom: "4px" }}>

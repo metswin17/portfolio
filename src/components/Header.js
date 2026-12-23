@@ -28,6 +28,7 @@ class Header extends Component {
   render() {
     if (this.props.sharedData) {
       var name = this.props.sharedData.name;
+      var subtitle = this.props.sharedData.subtitle;
       this.titles = this.props.sharedData.titles; //...map(x => [ x.toUpperCase(), 1500 ] ).flat();
     }
 
@@ -101,7 +102,13 @@ class Header extends Component {
         <div className="row aligner" style={{height: '90%'}}>
           <div className="col-md-12">
             <div>
-              <span className="iconify header-icon" data-icon="la:laptop-code" data-inline="false"></span>
+              <div className="header-computer-frame">
+                <img
+                  src="images/header/datapoint6000.jpg"
+                  alt="Vintage Datapoint 6000 computer representing my beginnings in technology"
+                  className="header-computer-image"
+                />
+              </div>
               <br/>
               <h1 className="mb-0">
                 {name}
@@ -109,7 +116,8 @@ class Header extends Component {
               <div className="title-container">
                 <HeaderTitleTypeAnimation />
               </div>
-              
+
+              <p className="header-subtitle">{subtitle}</p>
             </div>
           </div>
         </div>
