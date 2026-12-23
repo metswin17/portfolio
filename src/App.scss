@@ -59,12 +59,11 @@ header {
 	-webkit-background-size: cover;
 	text-align: center;
 	overflow: hidden;
-	background-color: #E3F0FA;
-  background-size: 2px 2px; 
-	-webkit-background-size: cover;
-	-moz-background-size: cover;
-	-o-background-size: cover;
-	background-size: cover;
+    background-color: #E3F0FA;
+    background-image: linear-gradient(rgba(227, 240, 250, 0.55), rgba(227, 240, 250, 0.55)), url('./assets/portfolio-background-soft.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 	padding-top: 150px;
 	padding-bottom: 0;
 }

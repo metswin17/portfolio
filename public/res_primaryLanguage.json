@@ -1,192 +1,176 @@
 {
-    "basic_info": {
-      "description_header": "Hello, I'm Luis Lopez.",
-"description": "I'm a full-stack software developer, U.S. Navy veteran, and recent software development graduate with a passion for creating technology that makes a meaningful difference.\n\nMy background in military operations and satellite communications has shaped my approach to problem-solving, teamwork, adaptability, and attention to detail.\n\nMy technical experience includes JavaScript, React, React Native, Node.js, Express, REST APIs, SQL databases, authentication, and automated testing.\n\nI enjoy building applications that bring together creativity, functionality, and purpose. From emergency communication to daily inspiration and music appreciation, my projects reflect my belief that technology can improve lives and bring people together.\n\nI am committed to continuous learning, expanding my technical abilities, and contributing to solutions that make a positive impact.",
-      "section_name": {
-        "about": "About me",
-        "projects": "Projects",
-        "skills": "Skills",
-        "experience": "Experience"
-      }
+  "basic_info": {
+    "description_header": "Hello, I'm Luis Lopez.",
+    "description": "I'm a full-stack software developer, U.S. Navy veteran, and recent software development graduate with a passion for creating technology that makes a meaningful difference.\n\nMy background in military operations and satellite communications has shaped my approach to problem-solving, teamwork, adaptability, and attention to detail.\n\nMy technical experience includes JavaScript, React, React Native, Node.js, Express, REST APIs, SQL databases, authentication, and automated testing.\n\nI enjoy building applications that bring together creativity, functionality, and purpose. From emergency communication to daily inspiration and music appreciation, my projects reflect my belief that technology can improve lives and bring people together.\n\nI am committed to continuous learning, expanding my technical abilities, and contributing to solutions that make a positive impact.",
+    "section_name": {
+      "about": "About me",
+      "projects": "Projects",
+      "skills": "Skills",
+      "experience": "Experience"
+    }
+  },
+  "projects": [
+    {
+      "title": "SaveME — Emergency Locate",
+      "startDate": "2026",
+      "description": "SaveME is a mobile emergency communication application designed to help individuals share their location and request assistance from trusted contacts.\n\nThe application combines GPS location services, emergency contact management, and native SMS and email integration within a simplified interface.\n\nBuilt using React Native, Expo, JavaScript, Node.js, Express, Sequelize, and PostgreSQL, SaveME demonstrates full-stack mobile application development, REST API integration, and automated testing.\n\nThe Android prototype has been built, installed, tested on a physical device, and successfully demonstrated.\n\nDevelopment status: Active development. Future enhancements include voice activation, periodic location updates, multilingual support, and iOS compatibility.\n\nSaveME is currently a prototype and is not a replacement for emergency services.",
+      "images": [
+        "images/portfolio/saveme/saveme-logo.png"
+      ],
+      "url": "",
+      "technologies": [
+        {
+          "class": "devicon-react-original",
+          "name": "React Native"
+        },
+        {
+          "class": "devicon-javascript-plain",
+          "name": "JavaScript"
+        },
+        {
+          "class": "devicon-nodejs-plain",
+          "name": "Node.js"
+        },
+        {
+          "class": "devicon-express-original",
+          "name": "Express"
+        },
+        {
+          "class": "devicon-postgresql-plain",
+          "name": "PostgreSQL"
+        },
+        {
+          "class": "devicon-sequelize-plain",
+          "name": "Sequelize"
+        }
+      ]
     },
-    "projects": [
-
-      {
-        "title": "SaveME — Emergency Locate",
-        "startDate": "2026",
-        "description": "SaveME is a mobile emergency communication application designed to help individuals share their location and request assistance from trusted contacts.\n\nThe application combines GPS location services, emergency contact management, and native SMS and email integration within a simplified interface.\n\nBuilt using React Native, Expo, JavaScript, Node.js, Express, Sequelize, and PostgreSQL, SaveME demonstrates full-stack mobile application development, REST API integration, and automated testing.\n\nThe Android prototype has been built, installed, tested on a physical device, and successfully demonstrated.\n\nDevelopment status: Active development. Future enhancements include voice activation, periodic location updates, multilingual support, and iOS compatibility.\n\nSaveME is currently a prototype and is not a replacement for emergency services.",
-        "images": [
-          "images/portfolio/saveme/saveme-logo.png"
-        ],
-        "url": "",
-        "technologies": [
-          {
-            "class": "devicon-react-original",
-            "name": "React Native"
-          },
-          {
-            "class": "devicon-javascript-plain",
-            "name": "JavaScript"
-          },
-          {
-            "class": "devicon-nodejs-plain",
-            "name": "Node.js"
-          },
-          {
-            "class": "devicon-express-original",
-            "name": "Express"
-          },
-          {
-            "class": "devicon-postgresql-plain",
-            "name": "PostgreSQL"
-          },
-          {
-            "class": "devicon-sequelize-plain",
-            "name": "Sequelize"
-          }
-        ]
-      },
-
-      {
-        "title": "Humanity in Frames",
-        "startDate": "2026",
-        "description": "Humanity in Frames is a full-stack inspirational web application created to provide a peaceful digital space for reflection, personal growth, and reconnecting with humanity and nature.\n\nThe application brings together four forms of inspiration: meaningful quotes, recommended books, reflective imagery, and stories that connect us through shared human experiences.\n\nBuilt using React, JavaScript, Vite, React Bootstrap, Node.js, and Express, the application integrates the Google Books and ZenQuotes APIs to deliver inspirational content.\n\nThe project emphasizes component-based architecture, REST API integration, visual storytelling, and thoughtful user-centered design.\n\nIts guiding philosophy is simple: even a few quiet moments can change the direction of a day.\n\nFuture enhancements include allowing visitors to contribute their own inspirational stories.\n\nInspire • Learn • Grow",
-        "images": [
-          "images/portfolio/humanity-in-frames/humanity-home.png",
-          "images/portfolio/humanity-in-frames/humanity-fullpage.png",
-          "images/portfolio/humanity-in-frames/humanity-about.png"
-        ],
-        "url": "https://humanityinframes.netlify.app",
-        "technologies": [
-          {
-            "class": "devicon-react-original",
-            "name": "React"
-          },
-          {
-            "class": "devicon-javascript-plain",
-            "name": "JavaScript"
-          },
-          {
-            "class": "devicon-nodejs-plain",
-            "name": "Node.js"
-          },
-          {
-            "class": "devicon-express-original",
-            "name": "Express"
-          },
-          {
-            "class": "devicon-bootstrap-plain",
-            "name": "Bootstrap"
-          },
-          {
-            "class": "devicon-css3-plain",
-            "name": "CSS3"
-          }
-        ]
-      },
-
-      {
-        "title": "Salmon Cookies",
-        "startDate": "2026",
-        "description": "Team project; The Tea Explorer website is the culmination of extensive development efforts, representing my most expansive project to date. Throughout its creation, I delved into various technologies and received invaluable feedback from a talented team of curators. This platform aims to alleviate the consumer challenge of navigating the intricate landscape of teas by offering a user-friendly interface centered around an interactive map.",
-        "images": [
-          "images/portfolio/personal-project/salmoncookies.png",
-          "images/portfolio/tea-explorer/p2.jpg"
-        ],
-        "url": "https://team-quicm.github.io/Tea-Explorer/index.html",
-        "technologies": [
-          {
-            "class": "devicon-html5-plain",
-            "name": "HTML 5"
-          },
-          {
-            "class": "devicon-css3-plain",
-            "name": "CSS 3"
-          },
-          {
-            "class": "devicon-javascript-plain",
-            "name": "JavaScript"
-          }
-        ]
-      },
-      {
-        "title": "8trackVinyl",
-        "startDate": "2026",
-        "description": "Personal project; a split landing page that have my job position and skills; click on either box takes you to my resume with timeline. :)",
-        "images": [
-          "images/portfolio/personal-project/8trackvinyl.png",
-          "images/portfolio/personal-project/p2.jpg"
-        ],
-        "url": "https://qilinxie02.github.io/resume/",
-        "technologies": [
-          {
-            "class": "devicon-html5-plain",
-            "name": "HTML 5"
-          },
-          {
-            "class": "devicon-css3-plain",
-            "name": "CSS 3"
-          },
-          {
-            "class": "devicon-javascript-plain",
-            "name": "JavaScript"
-          }
-        ]
-      },
-      {
-        "title": "Gallery of Horns",
-        "startDate": "2026",
-        "description": "One of the first react app I was working during my time in Code Fellows 301. I've learned a lot!",
-        "images": [
-          "images/portfolio/personal-project/galleryhorns.png",
-          "images/portfolio/react-app/p2.jpg"
-        ],
-        "url": "https://qilin-qallery-of-horns.netlify.app/",
-        "technologies": [
-          {
-            "class": "devicon-bootstrap-plain",
-            "name": "Bootstrap"
-          },
-          {
-            "class": "devicon-css3-plain",
-            "name": "CSS 3"
-          },
-          {
-            "class": "devicon-javascript-plain",
-            "name": "JavaScript"
-          }
-        ]
-      }
-    ],
-    "experience": [
-      {
-        "company": "Goodwill Javascript Developer",
-        "title": "Front-End Developer student",
-        "years": "11.2025 - present",
-        "mainTech": [
-          "Student"
-        ],
-        "technologies": [
-          "HTML",
-          "JavaScript",
-          "Bootstrap",
-          "CSS"
-        ]
-      },
-      {
-        "company": "Danielle Luiz Nicole Services",
-        "title": "Satellite Communications",
-        "years": "9.2015",
-        "mainTech": [
-          "Contract"
-        ],
-        "technologies": [
-          "RxJS",
-          "Django",
-          "PHP",
-          "JavaScript",
-          "DHTMLX Gantt"
-        ]
-      }
-    ]
-  }
+    {
+      "title": "Humanity in Frames",
+      "startDate": "2026",
+      "description": "Humanity in Frames is a full-stack inspirational web application created to provide a peaceful digital space for reflection, personal growth, and reconnecting with humanity and nature.\n\nThe application brings together four forms of inspiration: meaningful quotes, recommended books, reflective imagery, and stories that connect us through shared human experiences.\n\nBuilt using React, JavaScript, Vite, React Bootstrap, Node.js, and Express, the application integrates the Google Books and ZenQuotes APIs to deliver inspirational content.\n\nThe project emphasizes component-based architecture, REST API integration, visual storytelling, and thoughtful user-centered design.\n\nIts guiding philosophy is simple: even a few quiet moments can change the direction of a day.\n\nFuture enhancements include allowing visitors to contribute their own inspirational stories.\n\nInspire • Learn • Grow",
+      "images": [
+        "images/portfolio/humanity-in-frames/humanity-home.png",
+        "images/portfolio/humanity-in-frames/humanity-fullpage.png",
+        "images/portfolio/humanity-in-frames/humanity-about.png"
+      ],
+      "url": "https://humanityinframes.netlify.app",
+      "technologies": [
+        {
+          "class": "devicon-react-original",
+          "name": "React"
+        },
+        {
+          "class": "devicon-javascript-plain",
+          "name": "JavaScript"
+        },
+        {
+          "class": "devicon-nodejs-plain",
+          "name": "Node.js"
+        },
+        {
+          "class": "devicon-express-original",
+          "name": "Express"
+        },
+        {
+          "class": "devicon-bootstrap-plain",
+          "name": "Bootstrap"
+        },
+        {
+          "class": "devicon-css3-plain",
+          "name": "CSS3"
+        }
+      ]
+    },
+    {
+      "title": "8trackVinyl",
+      "startDate": "2026",
+      "description": "An interactive music discovery application celebrating original recordings and their cover versions across generations.\n\nVisitors experience five music battles, listen to paired recordings, and vote for their preferred interpretation. An animated music carousel, timed playback, illuminated voting controls, and a final results chart create an engaging musical experience.\n\nBuilt with JavaScript, HTML5, CSS3, the YouTube IFrame API, Swiper.js, and Chart.js. The application demonstrates asynchronous programming, event-driven interactions, state management, browser-based vote persistence, and data visualization.\n\nThe modernization also includes a reusable YouTube video compatibility tester to support future music selections.\n\nCelebrating the timeless connection between music, generations, and personal memories.",
+      "images": [
+        "images/portfolio/8trackvinyl/8track-home.png",
+        "images/portfolio/8trackvinyl/8track-carousel.png",
+        "images/portfolio/8trackvinyl/8track-battle.png",
+        "images/portfolio/8trackvinyl/8track-results.png"
+      ],
+      "url": "https://8trackvinyl.netlify.app",
+      "technologies": [
+        {
+          "class": "devicon-html5-plain",
+          "name": "HTML5"
+        },
+        {
+          "class": "devicon-css3-plain",
+          "name": "CSS3"
+        },
+        {
+          "class": "devicon-javascript-plain",
+          "name": "JavaScript"
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Goodwill Industries",
+      "title": "Advanced Software Development in Full-Stack JavaScript",
+      "years": "Completed December 17, 2026",
+      "mainTech": [
+        "Certificate of Completion"
+      ],
+      "technologies": [
+        "JavaScript",
+        "React",
+        "React Native",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "MongoDB",
+        "REST APIs",
+        "Git",
+        "Automated Testing"
+      ]
+    },
+    {
+      "company": "Danielle Luiz Nicole Services",
+      "title": "Satellite & Cable Communications",
+      "years": "",
+      "mainTech": [
+        "Contractor"
+      ],
+      "technologies": [
+        "Time Warner Cable",
+        "DIRECTV",
+        "DISH Network",
+        "PrimeStar Satellite"
+      ]
+    },
+    {
+      "company": "United States Navy",
+      "title": "Operations Specialist — Radar Operations",
+      "years": "",
+      "mainTech": [
+        "Military Service"
+      ],
+      "technologies": [
+        "Radar Systems",
+        "Situational Awareness",
+        "Operational Coordination",
+        "Teamwork"
+      ]
+    },
+    {
+      "company": "Equitable Life Assurance",
+      "title": "Computer Operations",
+      "years": "",
+      "mainTech": [
+        "Computer Systems Operations"
+      ],
+      "technologies": [
+        "Datapoint 6000",
+        "Magnetic Tape Processing",
+        "Process Automation",
+        "CHAINPLS"
+      ]
+    }
+  ]
+}
